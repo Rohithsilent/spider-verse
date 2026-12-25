@@ -351,7 +351,7 @@ def make_preview(bg: Image.Image, full_bar: Image.Image) -> None:
     entries = [
         "Fedora Linux (7.3.10-300.fc45.x86_64) 45 (Workstation Edition)",
         "Fedora Linux (7.3.10-200.fc44.x86_64) 44 (Workstation Edition)",
-        "Fedora Linux (0-rescue-0646b00b7608440e979acf0254d8470f) 43",
+        "Fedora Linux (0-rescue-0123456789abcdef0123456789abcdef) 43",
         "Windows Boot Manager (on /dev/nvme0n1p1)",
         "UEFI Firmware Settings",
     ]
